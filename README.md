@@ -83,11 +83,6 @@ En **marzo empiezo prácticas** y busco un equipo con experiencia del que aprend
   <img height="180" src="https://raw.githubusercontent.com/Alexiis23/Alexiis23/main/profile-summary-card-output/gruvbox/2-most-commit-language.svg" alt="Lenguajes más usados">
 </p>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Alexiis23&show_icons=true&hide_border=true&bg_color=0d1430&title_color=d4af37&icon_color=d4af37&text_color=e8e2d0&ring_color=d4af37&locale=es" alt="Estadísticas de GitHub">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alexiis23&layout=compact&hide_border=true&bg_color=0d1430&title_color=d4af37&text_color=e8e2d0&locale=es" alt="Lenguajes más usados">
-</p>
-
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## 🎮 Fuera del código
