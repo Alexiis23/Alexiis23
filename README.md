@@ -77,6 +77,9 @@ En **marzo empiezo prácticas** y busco un equipo con experiencia del que aprend
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## 🐍 Mi actividad
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Alexiis23/Alexiis23/output/snake.svg" alt="Serpiente recorriendo mi gráfica de contribuciones" width="100%">
+</p>
 
 <p align="center">
   <img height="180" src="https://raw.githubusercontent.com/Alexiis23/Alexiis23/main/profile-summary-card-output/gruvbox/3-stats.svg" alt="Estadísticas de GitHub">
